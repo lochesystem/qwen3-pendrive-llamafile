@@ -1,0 +1,17 @@
+# Modelos (baixar do Hugging Face — ver README)
+*.gguf
+
+# Executável llamafile (baixar do GitHub Releases — ver README)
+llamafile*.exe
+llamafile-*
+!pendrive/
+
+# Colab / testes locais
+__pycache__/
+.ipynb_checkpoints/
+_test-*
+
+# OS
+Thumbs.db
+Desktop.ini
+System Volume Information/
